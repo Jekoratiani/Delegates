@@ -1,0 +1,14 @@
+C:\Users\jekor\source\repos\delegatebi\delegatebi\bin\Debug\net8.0\delegatebi.exe
+C:\Users\jekor\source\repos\delegatebi\delegatebi\bin\Debug\net8.0\delegatebi.deps.json
+C:\Users\jekor\source\repos\delegatebi\delegatebi\bin\Debug\net8.0\delegatebi.runtimeconfig.json
+C:\Users\jekor\source\repos\delegatebi\delegatebi\bin\Debug\net8.0\delegatebi.dll
+C:\Users\jekor\source\repos\delegatebi\delegatebi\bin\Debug\net8.0\delegatebi.pdb
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.AssemblyInfoInputs.cache
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.AssemblyInfo.cs
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.csproj.CoreCompileInputs.cache
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.dll
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\refint\delegatebi.dll
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.pdb
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\delegatebi.genruntimeconfig.cache
+C:\Users\jekor\source\repos\delegatebi\delegatebi\obj\Debug\net8.0\ref\delegatebi.dll
